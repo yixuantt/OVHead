@@ -1,6 +1,4 @@
-# OVHead
 
-Official implementation of **OVHead**: *Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution*.
 
 ![OVHead Banner](assets/banner.png)
 
