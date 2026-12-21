@@ -1,0 +1,28 @@
+{
+  "method": "OVHead",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "calibration_dataset": "Natural Questions (held-out calibration split)",
+  "num_queries": 222,
+  "num_layers": 32,
+  "num_heads": 32,
+  "top_k": 16,
+  "top_heads": [
+    [13, 6],
+    [16, 1],
+    [14, 31],
+    [13, 18],
+    [13, 4],
+    [14, 29],
+    [16, 21],
+    [14, 20],
+    [17, 24],
+    [17, 29],
+    [16, 26],
+    [13, 1],
+    [17, 25],
+    [16, 19],
+    [17, 28],
+    [14, 2]
+  ],
+  "top_heads_str": "13-6,16-1,14-31,13-18,13-4,14-29,16-21,14-20,17-24,17-29,16-26,13-1,17-25,16-19,17-28,14-2"
+}

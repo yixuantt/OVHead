@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovhead"
+version = "0.1.0"
+description = "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Yixuan Tang", email = "ytangch@connect.ust.hk" },
+    { name = "Yi Yang", email = "imyiyang@ust.hk" },
+]
+dependencies = [
+    "torch>=2.4.0",
+    "transformers>=4.56.0",
+    "accelerate>=0.26.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ovhead = ["configs/*.json"]

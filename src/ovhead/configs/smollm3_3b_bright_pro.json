@@ -1,0 +1,28 @@
+{
+  "method": "OVHead",
+  "model": "HuggingFaceTB/SmolLM3-3B",
+  "calibration_dataset": "BRIGHT-Pro (20 held-out queries per domain)",
+  "num_queries": 140,
+  "num_layers": 36,
+  "num_heads": 16,
+  "top_k": 16,
+  "top_heads": [
+    [19, 0],
+    [19, 3],
+    [19, 8],
+    [19, 2],
+    [15, 6],
+    [19, 1],
+    [19, 7],
+    [23, 10],
+    [19, 4],
+    [19, 10],
+    [18, 7],
+    [15, 15],
+    [19, 5],
+    [23, 2],
+    [22, 12],
+    [19, 6]
+  ],
+  "top_heads_str": "19-0,19-3,19-8,19-2,15-6,19-1,19-7,23-10,19-4,19-10,18-7,15-15,19-5,23-2,22-12,19-6"
+}
