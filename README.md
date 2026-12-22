@@ -69,6 +69,15 @@ python scripts/calibrate_heads.py \
 ## Citation
 
 ```bibtex
+@misc{tang2026lookingusingtrainingfreellm,
+      title={Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution}, 
+      author={Yixuan Tang and Yi Yang},
+      year={2026},
+      eprint={2612.34997},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.34997}, 
+}
 ```
 
 ## License
